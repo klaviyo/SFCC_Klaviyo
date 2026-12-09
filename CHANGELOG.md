@@ -10,6 +10,9 @@ bumped for multiple releases during one month.
 <!-- BEGIN RELEASE NOTES -->
 ### [Unreleased]
 
+#### Changed
+- Updated Klaviyo V3 API revision to 2026-10-15.
+
 ### [26.7.0] - 2026-07-17
 
 #### Added
