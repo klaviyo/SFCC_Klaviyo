@@ -10,6 +10,8 @@ bumped for multiple releases during one month.
 <!-- BEGIN RELEASE NOTES -->
 ### [Unreleased]
 
+### [26.12.0] - 2026-12-14
+
 #### Changed
 - Updated Klaviyo V3 API revision to 2026-10-15.
 
@@ -145,7 +147,8 @@ bumped for multiple releases during one month.
 <!-- END RELEASE NOTES -->
 
 <!-- BEGIN LINKS -->
-[Unreleased]: https://github.com/klaviyo/SFCC_Klaviyo/compare/26.7.0...HEAD
+[Unreleased]: https://github.com/klaviyo/SFCC_Klaviyo/compare/26.12.0...HEAD
+[26.12.0]: https://github.com/klaviyo/SFCC_Klaviyo/compare/26.7.0...26.12.0
 [26.7.0]: https://github.com/klaviyo/SFCC_Klaviyo/compare/26.5.0...26.7.0
 [26.5.0]: https://github.com/klaviyo/SFCC_Klaviyo/compare/25.11.0...26.5.0
 [25.11.0]: https://github.com/klaviyo/SFCC_Klaviyo/compare/25.8.0...25.11.0
