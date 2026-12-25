@@ -31,7 +31,7 @@ var KlaviyoEventService = ServiceRegistry.createService('KlaviyoEventService', {
    * - Append the request HTTP query string as a URL parameter
    *
    * @param {dw.svc.HTTPService} svc - HTTP Service instance
-   * @param {Object} args - Additional paramaters
+   * @param {Object} args - Additional parameters
    * @returns {String} - A JSON string of the args
    */
     createRequest: function (svc, args) {
@@ -103,7 +103,7 @@ var KlaviyoSubscribeProfilesService = ServiceRegistry.createService('KlaviyoSubs
    * - Append the request HTTP query string as a URL parameter
    *
    * @param {dw.svc.HTTPService} svc - HTTP Service instance
-   * @param {Object} args - Additional paramaters
+   * @param {Object} args - Additional parameters
    * @returns {String} - A JSON string of the args
    */
     createRequest: function (svc, args) {
